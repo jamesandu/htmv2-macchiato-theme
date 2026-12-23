@@ -1178,3 +1178,166 @@
   [class*="timezone-manage-style"] .ant-radio-wrapper > span:not(.ant-radio) {
     color: var(--ctp-text) !important;
   }
+
+/* ===== v14 fixes: antd v3 DatePicker / Calendar dropdown ===== */
+
+  .ant-calendar-picker-container { color: var(--ctp-text) !important; }
+  .ant-calendar {
+    background-color: var(--ctp-mantle) !important;
+    border-color: var(--ctp-surface1) !important;
+    color: var(--ctp-text) !important;
+    box-shadow: 0 6px 20px rgba(0,0,0,.45) !important;
+  }
+  .ant-calendar-input,
+  .ant-calendar-range .ant-calendar-input,
+  .ant-calendar-range .ant-calendar-time-picker-input {
+    background: var(--ctp-base) !important;
+    color: var(--ctp-text) !important;
+    border-color: var(--ctp-surface2) !important;
+  }
+  .ant-calendar-input::placeholder,
+  .ant-calendar-range-picker-input::placeholder { color: var(--ctp-overlay1) !important; }
+  .ant-calendar-picker-input.ant-input,
+  .ant-calendar-picker-input {
+    background: var(--ctp-mantle) !important;
+    color: var(--ctp-text) !important;
+    border-color: var(--ctp-surface2) !important;
+  }
+  .ant-calendar-picker-input::placeholder { color: var(--ctp-overlay1) !important; }
+  .ant-calendar-picker-clear { background: var(--ctp-mantle) !important; color: var(--ctp-overlay1) !important; }
+  .ant-calendar-picker-icon { color: var(--ctp-overlay1) !important; }
+  .ant-calendar-range-picker-input { background: transparent !important; color: var(--ctp-text) !important; }
+  .ant-calendar-range-picker-separator, .ant-calendar-range-middle { color: var(--ctp-overlay1) !important; }
+
+  .ant-calendar-header { border-bottom-color: var(--ctp-surface1) !important; color: var(--ctp-text) !important; }
+  .ant-calendar-header a { color: var(--ctp-subtext1) !important; }
+  .ant-calendar-header a:hover { color: var(--ctp-mauve) !important; }
+  .ant-calendar-header .ant-calendar-century-select,
+  .ant-calendar-header .ant-calendar-decade-select,
+  .ant-calendar-header .ant-calendar-month-select,
+  .ant-calendar-header .ant-calendar-year-select,
+  .ant-calendar-time .ant-calendar-day-select,
+  .ant-calendar-header .ant-calendar-day-select {
+    color: var(--ctp-text) !important;
+  }
+  .ant-calendar-header .ant-calendar-prev-month-btn:before,
+  .ant-calendar-header .ant-calendar-prev-month-btn:after,
+  .ant-calendar-header .ant-calendar-next-month-btn:before,
+  .ant-calendar-header .ant-calendar-next-month-btn:after,
+  .ant-calendar-header .ant-calendar-prev-year-btn:before,
+  .ant-calendar-header .ant-calendar-prev-year-btn:after,
+  .ant-calendar-header .ant-calendar-next-year-btn:before,
+  .ant-calendar-header .ant-calendar-next-year-btn:after {
+    border-color: var(--ctp-subtext1) !important;
+  }
+  .ant-calendar-header .ant-calendar-prev-month-btn:hover:before,
+  .ant-calendar-header .ant-calendar-prev-month-btn:hover:after,
+  .ant-calendar-header .ant-calendar-next-month-btn:hover:before,
+  .ant-calendar-header .ant-calendar-next-month-btn:hover:after {
+    border-color: var(--ctp-mauve) !important;
+  }
+  .ant-calendar-column-header, .ant-calendar-column-header-inner { color: var(--ctp-subtext0) !important; }
+  .ant-calendar-week-number-header .ant-calendar-column-header-inner { color: var(--ctp-overlay1) !important; }
+
+  .ant-calendar-date { color: var(--ctp-text) !important; background: transparent !important; border-color: transparent !important; }
+  .ant-calendar-date:hover { background: var(--ctp-surface0) !important; color: var(--ctp-text) !important; }
+  .ant-calendar-date:active { background: var(--ctp-mauve) !important; color: var(--ctp-crust) !important; }
+  .ant-calendar-today .ant-calendar-date { color: var(--ctp-mauve) !important; border-color: var(--ctp-mauve) !important; }
+  .ant-calendar-selected-day .ant-calendar-date { background: rgba(198,160,246,.25) !important; color: var(--ctp-mauve) !important; }
+  .ant-calendar-selected-date .ant-calendar-date,
+  .ant-calendar-selected-day .ant-calendar-selected-date .ant-calendar-date,
+  .ant-calendar-range .ant-calendar-selected-start-date .ant-calendar-date,
+  .ant-calendar-range .ant-calendar-selected-end-date .ant-calendar-date {
+    background: var(--ctp-mauve) !important;
+    color: var(--ctp-crust) !important;
+    border-color: var(--ctp-mauve) !important;
+  }
+  .ant-calendar-last-month-cell .ant-calendar-date,
+  .ant-calendar-last-month-cell .ant-calendar-date:hover,
+  .ant-calendar-next-month-btn-day .ant-calendar-date,
+  .ant-calendar-next-month-btn-day .ant-calendar-date:hover {
+    color: var(--ctp-overlay0) !important;
+    background: transparent !important;
+    border-color: transparent !important;
+  }
+  .ant-calendar-disabled-cell .ant-calendar-date,
+  .ant-calendar-disabled-cell .ant-calendar-date:hover {
+    color: var(--ctp-overlay0) !important;
+    background: var(--ctp-surface0) !important;
+    border-color: transparent !important;
+  }
+  .ant-calendar-disabled-cell.ant-calendar-selected-day .ant-calendar-date:before { background: rgba(0,0,0,.15) !important; }
+  .ant-calendar-range .ant-calendar-in-range-cell:before { background: rgba(198,160,246,.12) !important; }
+  .ant-calendar-week-number .ant-calendar-body tr:hover { background: var(--ctp-surface0) !important; }
+  .ant-calendar-week-number .ant-calendar-body tr.ant-calendar-active-week { background: var(--ctp-surface1) !important; }
+
+  .ant-calendar-footer { border-top-color: var(--ctp-surface1) !important; }
+  .ant-calendar-footer-btn a, .ant-calendar-today-btn, .ant-calendar-clear-btn { color: var(--ctp-mauve) !important; }
+  .ant-calendar .ant-calendar-clear-btn-disabled,
+  .ant-calendar .ant-calendar-today-btn-disabled { color: var(--ctp-overlay0) !important; }
+  .ant-calendar .ant-calendar-ok-btn {
+    background-color: var(--ctp-mauve) !important;
+    border-color: var(--ctp-mauve) !important;
+    color: var(--ctp-crust) !important;
+  }
+  .ant-calendar .ant-calendar-ok-btn:hover, .ant-calendar .ant-calendar-ok-btn:focus,
+  .ant-calendar .ant-calendar-ok-btn:active {
+    background-color: var(--ctp-lavender) !important;
+    border-color: var(--ctp-lavender) !important;
+    color: var(--ctp-crust) !important;
+  }
+  .ant-calendar .ant-calendar-ok-btn-disabled,
+  .ant-calendar .ant-calendar-ok-btn-disabled:hover {
+    background-color: var(--ctp-surface0) !important;
+    border-color: var(--ctp-surface1) !important;
+    color: var(--ctp-overlay0) !important;
+  }
+
+  .ant-calendar-month-panel, .ant-calendar-year-panel, .ant-calendar-decade-panel {
+    background: var(--ctp-mantle) !important; color: var(--ctp-text) !important;
+  }
+  .ant-calendar-month-panel-header, .ant-calendar-year-panel-header, .ant-calendar-decade-panel-header {
+    border-bottom-color: var(--ctp-surface1) !important; color: var(--ctp-text) !important;
+  }
+  .ant-calendar-month-panel-header a, .ant-calendar-year-panel-header a, .ant-calendar-decade-panel-header a {
+    color: var(--ctp-subtext1) !important;
+  }
+  .ant-calendar-month-panel-header a:hover, .ant-calendar-year-panel-header a:hover, .ant-calendar-decade-panel-header a:hover {
+    color: var(--ctp-mauve) !important;
+  }
+  .ant-calendar-month-panel-month, .ant-calendar-year-panel-year, .ant-calendar-decade-panel-decade {
+    color: var(--ctp-text) !important; background: transparent !important;
+  }
+  .ant-calendar-month-panel-month:hover, .ant-calendar-year-panel-year:hover, .ant-calendar-decade-panel-decade:hover {
+    background: var(--ctp-surface0) !important;
+  }
+  .ant-calendar-month-panel-selected-cell .ant-calendar-month-panel-month,
+  .ant-calendar-year-panel-selected-cell .ant-calendar-year-panel-year,
+  .ant-calendar-decade-panel-selected-cell .ant-calendar-decade-panel-decade {
+    background: var(--ctp-mauve) !important; color: var(--ctp-crust) !important;
+  }
+  .ant-calendar-month-panel-cell-disabled .ant-calendar-month-panel-month,
+  .ant-calendar-year-panel-last-decade-cell .ant-calendar-year-panel-year,
+  .ant-calendar-year-panel-next-decade-cell .ant-calendar-year-panel-year,
+  .ant-calendar-decade-panel-last-century-cell .ant-calendar-decade-panel-decade,
+  .ant-calendar-decade-panel-next-century-cell .ant-calendar-decade-panel-decade {
+    color: var(--ctp-overlay0) !important; background: transparent !important;
+  }
+
+  .ant-calendar-time-picker, .ant-calendar-time-picker-inner,
+  .ant-calendar-range.ant-calendar-time .ant-calendar-time-picker-combobox { background: var(--ctp-mantle) !important; }
+  .ant-calendar-time-picker-select { border-color: var(--ctp-surface1) !important; }
+  .ant-calendar-time-picker-select li { color: var(--ctp-text) !important; background: transparent !important; }
+  .ant-calendar-time-picker-select li:hover { background: var(--ctp-surface0) !important; }
+  li.ant-calendar-time-picker-select-option-selected { background: var(--ctp-surface1) !important; color: var(--ctp-mauve) !important; }
+  li.ant-calendar-time-picker-select-option-disabled { color: var(--ctp-overlay0) !important; }
+
+/* ===== v15 fixes: calendar disabled ok button contrast ===== */
+
+  .ant-calendar .ant-calendar-ok-btn-disabled,
+  .ant-calendar .ant-calendar-ok-btn-disabled:hover {
+    color: var(--ctp-overlay2) !important;
+  }
+  .ant-calendar-picker-container .ant-calendar-footer-btn .ant-calendar-ok-btn-disabled {
+    color: var(--ctp-overlay2) !important;
+  }
