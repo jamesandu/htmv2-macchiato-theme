@@ -1,49 +1,75 @@
 param(
-    [switch]$NoOpen
+    [switch]$NoOpen,
+    [switch]$PagesOnly
 )
 
 $ErrorActionPreference = 'Stop'
 
 $skillRoot = Split-Path -Parent $PSScriptRoot
-$src = Join-Path $skillRoot 'assets\edge-extension'
-$dst = Join-Path $env:LOCALAPPDATA 'HtmMacchiatoTheme'
+$srcPage  = Join-Path $skillRoot 'assets\edge-extension'
+$srcTheme = Join-Path $skillRoot 'assets\browser-theme'
 
-if (-not (Test-Path (Join-Path $src 'manifest.json'))) {
-    throw "Extension assets not found: $src"
+$dstPage  = Join-Path $env:LOCALAPPDATA 'HtmMacchiatoTheme'
+$dstTheme = Join-Path $env:LOCALAPPDATA 'HtmMacchiatoBrowserTheme'
+
+if (-not (Test-Path (Join-Path $srcPage 'manifest.json'))) {
+    throw "Page theme extension assets not found: $srcPage"
 }
 
-New-Item -ItemType Directory -Force $dst | Out-Null
-Copy-Item (Join-Path $src '*') $dst -Recurse -Force
+New-Item -ItemType Directory -Force $dstPage | Out-Null
+Copy-Item (Join-Path $srcPage '*') $dstPage -Recurse -Force
+Write-Output "Page theme extension installed to: $dstPage"
+Write-Output "PAGE_EXTENSION_PATH=$dstPage"
 
-Write-Output "Extension files installed to: $dst"
-
-# Check whether an unpacked extension already points at this folder in Edge/Chrome profiles
-$profiles = @(
-    (Join-Path $env:LOCALAPPDATA 'Microsoft\Edge\User Data'),
-    (Join-Path $env:LOCALAPPDATA 'Google\Chrome\User Data')
-)
-$loaded = $false
-foreach ($profile in $profiles) {
-    if (-not (Test-Path $profile)) { continue }
-    $prefs = Get-ChildItem $profile -Recurse -Depth 3 -Filter 'Preferences' -ErrorAction SilentlyContinue
-    foreach ($p in $prefs) {
-        try {
-            $txt = Get-Content $p.FullName -Raw -ErrorAction Stop
-            if ($txt -match [regex]::Escape($dst)) { $loaded = $true; break }
-        } catch { }
+$themeInstalled = $false
+if (-not $PagesOnly) {
+    if (Test-Path (Join-Path $srcTheme 'manifest.json')) {
+        New-Item -ItemType Directory -Force $dstTheme | Out-Null
+        Copy-Item (Join-Path $srcTheme '*') $dstTheme -Recurse -Force
+        $themeInstalled = $true
+        Write-Output "Browser theme installed to: $dstTheme"
+        Write-Output "BROWSER_THEME_PATH=$dstTheme"
+    } else {
+        Write-Output "Browser theme assets not found: $srcTheme"
     }
-    if ($loaded) { break }
 }
 
-try { Set-Clipboard -Value $dst } catch { }
+function Test-PathLoadedInBrowsers([string]$folder) {
+    $profiles = @(
+        (Join-Path $env:LOCALAPPDATA 'Microsoft\Edge\User Data'),
+        (Join-Path $env:LOCALAPPDATA 'Google\Chrome\User Data')
+    )
+    foreach ($profile in $profiles) {
+        if (-not (Test-Path $profile)) { continue }
+        $prefs = Get-ChildItem $profile -Recurse -Depth 3 -Filter 'Preferences' -ErrorAction SilentlyContinue
+        foreach ($p in $prefs) {
+            try {
+                $txt = Get-Content $p.FullName -Raw -ErrorAction Stop
+                if ($txt -match [regex]::Escape($folder)) { return $true }
+            } catch { }
+        }
+    }
+    return $false
+}
 
-if ($loaded) {
-    Write-Output "STATUS: ALREADY_LOADED"
-    Write-Output "Extension folder was updated. In the browser extensions page click Reload on 'HTM V2 Macchiato Theme', then refresh the page."
-} else {
-    Write-Output "STATUS: NEED_LOAD_UNPACKED"
-    Write-Output "Folder path copied to clipboard: $dst"
-    Write-Output "In the browser: open edge://extensions (or chrome://extensions) -> enable Developer mode -> Load unpacked -> select the folder above."
+$pageLoaded = Test-PathLoadedInBrowsers $dstPage
+if ($pageLoaded) { Write-Output "STATUS: PAGE_ALREADY_LOADED" } else { Write-Output "STATUS: PAGE_NEED_LOAD_UNPACKED" }
+
+if ($themeInstalled) {
+    $themeLoaded = Test-PathLoadedInBrowsers $dstTheme
+    if ($themeLoaded) { Write-Output "STATUS: BROWSER_THEME_ALREADY_LOADED" } else { Write-Output "STATUS: BROWSER_THEME_NEED_LOAD_UNPACKED" }
+}
+
+try { Set-Clipboard -Value $dstPage } catch { }
+
+Write-Output "Folder path copied to clipboard: $dstPage"
+Write-Output "In the browser: open edge://extensions (or chrome://extensions) -> enable Developer mode -> Load unpacked:"
+Write-Output "  1) page theme extension: $dstPage"
+if ($themeInstalled) {
+    Write-Output "  2) optional browser theme (tabs/toolbar/address bar): $dstTheme"
+}
+if ($pageLoaded) {
+    Write-Output "Already loaded before: click Reload on the extension in the extensions page, then refresh htmv2.huohua.cn."
 }
 
 if (-not $NoOpen) {
@@ -55,13 +81,20 @@ if (-not $NoOpen) {
         "$env:ProgramFiles\Google\Chrome\Application\chrome.exe",
         "${env:ProgramFiles(x86)}\Google\Chrome\Application\chrome.exe"
     ) | Where-Object { Test-Path $_ } | Select-Object -First 1
+    $brave = @(
+        "$env:ProgramFiles\BraveSoftware\Brave-Browser\Application\brave.exe",
+        "${env:ProgramFiles(x86)}\BraveSoftware\Brave-Browser\Application\brave.exe"
+    ) | Where-Object { Test-Path $_ } | Select-Object -First 1
     if ($edge) {
         Start-Process $edge 'edge://extensions/'
         Write-Output "Opened edge://extensions in Microsoft Edge."
     } elseif ($chrome) {
         Start-Process $chrome 'chrome://extensions/'
         Write-Output "Opened chrome://extensions in Google Chrome."
+    } elseif ($brave) {
+        Start-Process $brave 'brave://extensions/'
+        Write-Output "Opened brave://extensions in Brave."
     } else {
-        Write-Output "Edge/Chrome not found in default paths; open the extensions page manually."
+        Write-Output "Edge/Chrome/Brave not found in default paths; open the extensions page manually."
     }
 }
