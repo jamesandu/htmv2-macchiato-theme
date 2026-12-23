@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "HTM V2 Macchiato Theme",
+  "version": "1.0.0",
+  "description": "Catppuccin Macchiato dark theme for htmv2.huohua.cn (local CSS only).",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://htmv2.huohua.cn/*",
+        "http://htmv2.huohua.cn/*"
+      ],
+      "css": [
+        "macchiato.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
