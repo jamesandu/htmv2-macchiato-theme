@@ -1,0 +1,1180 @@
+
+  :root {
+    --ctp-crust: #181926;
+    --ctp-mantle: #1e2030;
+    --ctp-base: #24273a;
+    --ctp-surface0: #363a4f;
+    --ctp-surface1: #494d64;
+    --ctp-surface2: #5b6078;
+    --ctp-overlay0: #6e738d;
+    --ctp-overlay1: #8087a2;
+    --ctp-overlay2: #939ab7;
+    --ctp-subtext0: #a5adcb;
+    --ctp-subtext1: #b8c0e0;
+    --ctp-text: #cad3f5;
+    --ctp-mauve: #c6a0f6;
+    --ctp-lavender: #b7bdf8;
+    --ctp-blue: #8aadf4;
+    --ctp-sapphire: #7dc4e4;
+    --ctp-teal: #8bd5ca;
+    --ctp-green: #a6da95;
+    --ctp-yellow: #eed49f;
+    --ctp-peach: #f5a97f;
+    --ctp-red: #ed8796;
+    --ctp-pink: #f5bde6;
+    color-scheme: dark;
+  }
+
+  html, body, #root {
+    background: var(--ctp-base) !important;
+    color: var(--ctp-text) !important;
+  }
+  body { background-color: var(--ctp-base) !important; color: var(--ctp-text) !important; }
+  h1, h2, h3, h4, h5, h6, p, span, label, div, li, dt, dd {
+    color: inherit;
+  }
+  h1, h2, h3, h4, h5, h6 { color: var(--ctp-text) !important; }
+  a { color: var(--ctp-blue) !important; }
+  a:hover { color: var(--ctp-lavender) !important; }
+
+  /* ---------- Layout ---------- */
+  .ant-layout, .ant-layout-content, .ant-layout-body,
+  .ant-pro-layout, .ant-pro-layout-content,
+  .ant-pro-page-container, .ant-pro-page-container-children-content {
+    background: var(--ctp-base) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-layout-header, .ant-pro-global-header, .ant-pro-layout .ant-layout-header {
+    background: var(--ctp-mantle) !important;
+    color: var(--ctp-text) !important;
+    border-bottom: 1px solid var(--ctp-surface1) !important;
+  }
+  .ant-layout-sider, .ant-layout-sider-children, .ant-pro-sider, .ant-pro-sider-children {
+    background: var(--ctp-mantle) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-layout-footer { background: var(--ctp-base) !important; color: var(--ctp-subtext0) !important; }
+  .ant-layout-sider-trigger { background: var(--ctp-crust) !important; color: var(--ctp-text) !important; }
+
+  /* ---------- Menu ---------- */
+  .ant-menu, .ant-menu-light, .ant-menu-dark, .ant-menu-sub, .ant-menu-inline, .ant-menu-vertical {
+    background: var(--ctp-mantle) !important;
+    color: var(--ctp-text) !important;
+    border-color: var(--ctp-surface1) !important;
+  }
+  .ant-menu-item, .ant-menu-submenu-title { color: var(--ctp-subtext1) !important; }
+  .ant-menu-item:hover, .ant-menu-submenu-title:hover { color: var(--ctp-text) !important; background: var(--ctp-surface0) !important; }
+  .ant-menu-item-selected, .ant-menu-submenu-selected,
+  .ant-menu-item-selected > a, .ant-menu-item-selected > a:hover, .ant-menu-submenu-selected > .ant-menu-submenu-title {
+    color: var(--ctp-mauve) !important;
+    background: var(--ctp-surface0) !important;
+  }
+  .ant-menu-item::after, .ant-menu-submenu-title::after { border-right-color: var(--ctp-mauve) !important; }
+  .ant-menu-submenu-arrow { color: var(--ctp-subtext0) !important; }
+
+  /* ---------- Card ---------- */
+  .ant-card, .ant-pro-card, .ant-card-bordered, .ant-pro-card-body {
+    background: var(--ctp-mantle) !important;
+    border-color: var(--ctp-surface1) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-card-head { background: transparent !important; border-bottom-color: var(--ctp-surface1) !important; color: var(--ctp-text) !important; }
+  .ant-card-head-title, .ant-card-extra { color: var(--ctp-text) !important; }
+  .ant-card-meta-title { color: var(--ctp-text) !important; }
+  .ant-card-meta-description { color: var(--ctp-subtext0) !important; }
+
+  /* ---------- Table ---------- */
+  .ant-table-wrapper, .ant-table, .ant-table table, .ant-table-container,
+  .ant-table-header, .ant-table-body, .ant-table-fixed-left, .ant-table-fixed-right {
+    background: var(--ctp-base) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-table-thead > tr > th {
+    background: var(--ctp-surface0) !important;
+    color: var(--ctp-text) !important;
+    border-color: var(--ctp-surface1) !important;
+  }
+  .ant-table-thead > tr > th::before { background-color: var(--ctp-surface2) !important; }
+  .ant-table-tbody > tr > td {
+    background: var(--ctp-base) !important;
+    color: var(--ctp-text) !important;
+    border-color: var(--ctp-surface1) !important;
+  }
+  .ant-table-tbody > tr:hover > td, .ant-table-tbody > tr.ant-table-row-hover > td { background: var(--ctp-surface0) !important; }
+  .ant-table-tbody > tr.ant-table-row-selected > td { background: var(--ctp-surface1) !important; }
+  .ant-table-tbody > tr.ant-table-expanded-row > td { background: var(--ctp-mantle) !important; }
+  .ant-table-placeholder, .ant-table-placeholder:hover > td { background: var(--ctp-base) !important; color: var(--ctp-subtext0) !important; }
+  .ant-table-footer { background: var(--ctp-mantle) !important; color: var(--ctp-text) !important; }
+  .ant-table-summary { background: var(--ctp-mantle) !important; }
+  .ant-table-column-sorter, .ant-table-filter-trigger { color: var(--ctp-overlay1) !important; }
+
+  /* ---------- Form / Inputs ---------- */
+  .ant-input, .ant-input-affix-wrapper, .ant-input-number, .ant-input-number-input,
+  .ant-picker, .ant-select-selector, .ant-cascader-picker, textarea.ant-input {
+    background: var(--ctp-mantle) !important;
+    color: var(--ctp-text) !important;
+    border-color: var(--ctp-surface2) !important;
+  }
+  .ant-input-affix-wrapper .ant-input { background: transparent !important; }
+  .ant-input::placeholder, .ant-input-number-input::placeholder, .ant-select-selection-placeholder { color: var(--ctp-overlay1) !important; }
+  .ant-input:hover, .ant-input:focus, .ant-input-focused,
+  .ant-input-affix-wrapper:hover, .ant-input-affix-wrapper-focused,
+  .ant-select:hover .ant-select-selector, .ant-select-focused .ant-select-selector,
+  .ant-picker:hover, .ant-picker-focused, .ant-input-number:hover, .ant-input-number-focused {
+    border-color: var(--ctp-mauve) !important;
+    box-shadow: none !important;
+  }
+  .ant-input-password-icon, .ant-input-clear-icon, .ant-picker-suffix, .ant-select-arrow { color: var(--ctp-overlay1) !important; }
+  .ant-form-item-label > label { color: var(--ctp-subtext1) !important; }
+  .ant-form-item-extra, .ant-form-explain, .ant-form-item-explain { color: var(--ctp-subtext0) !important; }
+  .ant-form-item-has-error .ant-input, .ant-form-item-has-error .ant-select-selector { border-color: var(--ctp-red) !important; }
+  .ant-select-dropdown, .ant-cascader-menu, .ant-picker-panel-container, .ant-picker-dropdown .ant-picker-panel-container {
+    background: var(--ctp-mantle) !important;
+    border-color: var(--ctp-surface1) !important;
+    color: var(--ctp-text) !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,.45) !important;
+  }
+  .ant-select-item, .ant-cascader-menu-item { color: var(--ctp-text) !important; }
+  .ant-select-item-option-active:not(.ant-select-item-option-disabled),
+  .ant-select-tree-node-content-wrapper:hover { background: var(--ctp-surface0) !important; }
+  .ant-select-item-option-selected:not(.ant-select-item-option-disabled) { background: var(--ctp-surface1) !important; color: var(--ctp-mauve) !important; }
+  .ant-picker-header, .ant-picker-content th, .ant-picker-cell { color: var(--ctp-text) !important; }
+  .ant-picker-cell-in-view.ant-picker-cell-selected .ant-picker-cell-inner { background: var(--ctp-mauve) !important; color: var(--ctp-crust) !important; }
+  .ant-picker-cell:hover .ant-picker-cell-inner { background: var(--ctp-surface0) !important; }
+
+  /* ---------- Buttons ---------- */
+  .ant-btn {
+    background: var(--ctp-surface0) !important;
+    border-color: var(--ctp-surface2) !important;
+    color: var(--ctp-text) !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+  }
+  .ant-btn:hover, .ant-btn:focus {
+    background: var(--ctp-surface1) !important;
+    border-color: var(--ctp-mauve) !important;
+    color: var(--ctp-mauve) !important;
+  }
+  .ant-btn-primary {
+    background: var(--ctp-mauve) !important;
+    border-color: var(--ctp-mauve) !important;
+    color: var(--ctp-crust) !important;
+    font-weight: 500;
+  }
+  .ant-btn-primary:hover, .ant-btn-primary:focus {
+    background: var(--ctp-lavender) !important;
+    border-color: var(--ctp-lavender) !important;
+    color: var(--ctp-crust) !important;
+  }
+  .ant-btn-link, .ant-btn-text, .ant-btn-link:hover, .ant-btn-text:hover {
+    background: transparent !important;
+    border-color: transparent !important;
+    color: var(--ctp-mauve) !important;
+  }
+  .ant-btn-dangerous { color: var(--ctp-red) !important; border-color: var(--ctp-red) !important; }
+  .ant-btn-dangerous.ant-btn-primary { background: var(--ctp-red) !important; color: var(--ctp-crust) !important; }
+  .ant-btn[disabled], .ant-btn[disabled]:hover {
+    background: var(--ctp-surface0) !important;
+    border-color: var(--ctp-surface1) !important;
+    color: var(--ctp-overlay1) !important;
+  }
+
+  /* ---------- Modal / Drawer / Dropdown / Popover / Tooltip ---------- */
+  .ant-modal-content, .ant-modal-header, .ant-modal-body, .ant-modal-footer { background: var(--ctp-mantle) !important; color: var(--ctp-text) !important; }
+  .ant-modal-header { border-bottom-color: var(--ctp-surface1) !important; }
+  .ant-modal-title, .ant-modal-confirm-title, .ant-modal-confirm-content { color: var(--ctp-text) !important; }
+  .ant-modal-footer { border-top-color: var(--ctp-surface1) !important; }
+  .ant-modal-close, .ant-modal-close-x { color: var(--ctp-subtext0) !important; }
+  .ant-modal-close:hover { color: var(--ctp-text) !important; }
+  .ant-modal-mask, .ant-drawer-mask { background: rgba(24,25,38,.65) !important; }
+  .ant-drawer-content, .ant-drawer-header, .ant-drawer-body, .ant-drawer-footer { background: var(--ctp-mantle) !important; color: var(--ctp-text) !important; }
+  .ant-drawer-header { border-bottom-color: var(--ctp-surface1) !important; }
+  .ant-drawer-title { color: var(--ctp-text) !important; }
+  .ant-dropdown-menu, .ant-dropdown-menu-submenu-title, .ant-dropdown-menu-item { background: var(--ctp-mantle) !important; color: var(--ctp-text) !important; }
+  .ant-dropdown-menu-item:hover, .ant-dropdown-menu-submenu-title:hover { background: var(--ctp-surface0) !important; color: var(--ctp-mauve) !important; }
+  .ant-dropdown-menu-item-divider { background: var(--ctp-surface1) !important; }
+  .ant-popover-inner { background: var(--ctp-mantle) !important; color: var(--ctp-text) !important; }
+  .ant-popover-title { color: var(--ctp-text) !important; border-bottom-color: var(--ctp-surface1) !important; }
+  .ant-popover-inner-content { color: var(--ctp-text) !important; }
+  .ant-tooltip-inner { background: var(--ctp-surface0) !important; color: var(--ctp-text) !important; }
+
+  /* ---------- Tabs / Pagination / Breadcrumb ---------- */
+  .ant-tabs, .ant-tabs-nav, .ant-tabs-content-holder, .ant-tabs-bar { color: var(--ctp-text) !important; border-color: var(--ctp-surface1) !important; }
+  .ant-tabs-nav .ant-tabs-tab { color: var(--ctp-subtext1) !important; }
+  .ant-tabs-nav .ant-tabs-tab:hover { color: var(--ctp-text) !important; }
+  .ant-tabs-nav .ant-tabs-tab-active, .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn { color: var(--ctp-mauve) !important; }
+  .ant-tabs-ink-bar { background: var(--ctp-mauve) !important; }
+  .ant-tabs-card-bar .ant-tabs-tab, .ant-tabs-card > .ant-tabs-nav .ant-tabs-tab { background: var(--ctp-mantle) !important; border-color: var(--ctp-surface1) !important; }
+  .ant-tabs-card-bar .ant-tabs-tab-active, .ant-tabs-card > .ant-tabs-nav .ant-tabs-tab-active { background: var(--ctp-surface0) !important; }
+  .ant-pagination-item { background: var(--ctp-surface0) !important; border-color: var(--ctp-surface2) !important; }
+  .ant-pagination-item a { color: var(--ctp-text) !important; }
+  .ant-pagination-item-active { border-color: var(--ctp-mauve) !important; }
+  .ant-pagination-item-active a { color: var(--ctp-mauve) !important; }
+  .ant-pagination-prev .ant-pagination-item-link, .ant-pagination-next .ant-pagination-item-link {
+    background: var(--ctp-surface0) !important; border-color: var(--ctp-surface2) !important; color: var(--ctp-text) !important;
+  }
+  .ant-pagination-disabled .ant-pagination-item-link { color: var(--ctp-overlay0) !important; }
+  .ant-pagination-options-quick-jumper input { background: var(--ctp-mantle) !important; color: var(--ctp-text) !important; border-color: var(--ctp-surface2) !important; }
+  .ant-pagination-item-ellipsis, .ant-pagination-item-link-icon { color: var(--ctp-subtext0) !important; }
+  .ant-breadcrumb, .ant-breadcrumb a, .ant-breadcrumb-link { color: var(--ctp-subtext1) !important; }
+  .ant-breadcrumb-separator { color: var(--ctp-overlay1) !important; }
+  .ant-breadcrumb a:hover { color: var(--ctp-mauve) !important; }
+
+  /* ---------- Tags / Alert / Descriptions / List / Collapse / Tree ---------- */
+  .ant-tag { background: var(--ctp-surface0) !important; border-color: var(--ctp-surface2) !important; color: var(--ctp-subtext1) !important; }
+  .ant-tag-green { background: rgba(166,218,149,.14) !important; border-color: rgba(166,218,149,.45) !important; color: var(--ctp-green) !important; }
+  .ant-tag-red, .ant-tag-volcano { background: rgba(237,135,150,.14) !important; border-color: rgba(237,135,150,.45) !important; color: var(--ctp-red) !important; }
+  .ant-tag-blue, .ant-tag-geekblue { background: rgba(138,173,244,.14) !important; border-color: rgba(138,173,244,.45) !important; color: var(--ctp-blue) !important; }
+  .ant-tag-orange { background: rgba(245,169,127,.14) !important; border-color: rgba(245,169,127,.45) !important; color: var(--ctp-peach) !important; }
+  .ant-tag-gold, .ant-tag-yellow { background: rgba(238,212,159,.14) !important; border-color: rgba(238,212,159,.45) !important; color: var(--ctp-yellow) !important; }
+  .ant-tag-cyan { background: rgba(139,213,202,.14) !important; border-color: rgba(139,213,202,.45) !important; color: var(--ctp-teal) !important; }
+  .ant-tag-purple, .ant-tag-magenta { background: rgba(198,160,246,.14) !important; border-color: rgba(198,160,246,.45) !important; color: var(--ctp-mauve) !important; }
+  .ant-alert { background: var(--ctp-surface0) !important; border-color: var(--ctp-surface2) !important; color: var(--ctp-text) !important; }
+  .ant-alert-info { background: rgba(138,173,244,.12) !important; border-color: rgba(138,173,244,.35) !important; color: var(--ctp-blue) !important; }
+  .ant-alert-success { background: rgba(166,218,149,.12) !important; border-color: rgba(166,218,149,.35) !important; color: var(--ctp-green) !important; }
+  .ant-alert-warning { background: rgba(238,212,159,.12) !important; border-color: rgba(238,212,159,.35) !important; color: var(--ctp-yellow) !important; }
+  .ant-alert-error { background: rgba(237,135,150,.12) !important; border-color: rgba(237,135,150,.35) !important; color: var(--ctp-red) !important; }
+  .ant-alert-message, .ant-alert-description { color: inherit !important; }
+  .ant-descriptions, .ant-descriptions-view, .ant-descriptions-item { color: var(--ctp-text) !important; }
+  .ant-descriptions-item-label { color: var(--ctp-subtext0) !important; }
+  .ant-descriptions-bordered .ant-descriptions-view { border-color: var(--ctp-surface1) !important; }
+  .ant-descriptions-bordered .ant-descriptions-item-label { background: var(--ctp-surface0) !important; color: var(--ctp-subtext1) !important; border-color: var(--ctp-surface1) !important; }
+  .ant-descriptions-bordered .ant-descriptions-item-content { background: var(--ctp-base) !important; color: var(--ctp-text) !important; border-color: var(--ctp-surface1) !important; }
+  .ant-list, .ant-list-item { color: var(--ctp-text) !important; border-color: var(--ctp-surface1) !important; }
+  .ant-list-bordered { border-color: var(--ctp-surface1) !important; }
+  .ant-list-item-meta-title { color: var(--ctp-text) !important; }
+  .ant-list-item-meta-description { color: var(--ctp-subtext0) !important; }
+  .ant-collapse, .ant-collapse-content, .ant-collapse > .ant-collapse-item { background: var(--ctp-mantle) !important; border-color: var(--ctp-surface1) !important; color: var(--ctp-text) !important; }
+  .ant-collapse-header { color: var(--ctp-text) !important; }
+  .ant-collapse-content-box { color: var(--ctp-text) !important; }
+  .ant-tree, .ant-tree .ant-tree-node-content-wrapper { background: transparent !important; color: var(--ctp-text) !important; }
+  .ant-tree .ant-tree-node-content-wrapper:hover { background: var(--ctp-surface0) !important; }
+  .ant-tree .ant-tree-node-content-wrapper.ant-tree-node-selected { background: var(--ctp-surface1) !important; color: var(--ctp-mauve) !important; }
+  .ant-tree-switcher { color: var(--ctp-subtext0) !important; }
+
+  /* ---------- Checkbox / Radio / Switch / Steps / Progress / Misc ---------- */
+  .ant-checkbox-inner, .ant-radio-inner { background: var(--ctp-mantle) !important; border-color: var(--ctp-surface2) !important; }
+  .ant-checkbox-checked .ant-checkbox-inner, .ant-radio-checked .ant-radio-inner { background: var(--ctp-mauve) !important; border-color: var(--ctp-mauve) !important; }
+  .ant-checkbox-checked .ant-checkbox-inner::after { border-color: var(--ctp-crust) !important; }
+  .ant-radio-inner::after { background-color: var(--ctp-crust) !important; }
+  .ant-switch { background: var(--ctp-surface2) !important; }
+  .ant-switch-checked { background: var(--ctp-mauve) !important; }
+  .ant-steps-item-title, .ant-steps-item-description { color: var(--ctp-text) !important; }
+  .ant-steps-item-wait .ant-steps-item-icon { background: var(--ctp-surface0) !important; border-color: var(--ctp-surface2) !important; }
+  .ant-steps-item-process .ant-steps-item-icon { background: var(--ctp-mauve) !important; border-color: var(--ctp-mauve) !important; }
+  .ant-steps-item-finish .ant-steps-item-icon { background: transparent !important; border-color: var(--ctp-mauve) !important; }
+  .ant-progress-inner { background: var(--ctp-surface0) !important; }
+  .ant-progress-bg { background: var(--ctp-mauve) !important; }
+  .ant-progress-text { color: var(--ctp-text) !important; }
+  .ant-spin-dot-item { background: var(--ctp-mauve) !important; }
+  .ant-spin-text { color: var(--ctp-mauve) !important; }
+  .ant-divider { border-color: var(--ctp-surface1) !important; }
+  .ant-divider-inner-text { color: var(--ctp-subtext0) !important; }
+  .ant-empty-description { color: var(--ctp-overlay1) !important; }
+  .ant-message-notice-content, .ant-notification-notice { background: var(--ctp-mantle) !important; color: var(--ctp-text) !important; box-shadow: 0 6px 20px rgba(0,0,0,.45) !important; }
+  .ant-notification-notice-message { color: var(--ctp-text) !important; }
+  .ant-notification-notice-description { color: var(--ctp-subtext1) !important; }
+  .ant-notification-notice-close { color: var(--ctp-subtext0) !important; }
+  .ant-avatar { background: var(--ctp-surface1) !important; color: var(--ctp-text) !important; }
+  .ant-badge-count { background: var(--ctp-red) !important; color: var(--ctp-crust) !important; box-shadow: 0 0 0 1px var(--ctp-base) !important; }
+  .ant-slider-rail { background: var(--ctp-surface1) !important; }
+  .ant-slider-track { background: var(--ctp-mauve) !important; }
+  .ant-slider-handle { border-color: var(--ctp-mauve) !important; background: var(--ctp-base) !important; }
+  .ant-calendar, .ant-calendar-picker-container .ant-calendar { background: var(--ctp-mantle) !important; border-color: var(--ctp-surface1) !important; color: var(--ctp-text) !important; }
+
+  /* ---------- Inline white backgrounds fallback ---------- */
+  [style*="background: rgb(255, 255, 255)"],
+  [style*="background-color: rgb(255, 255, 255)"],
+  [style*="background:#fff"], [style*="background: #fff"],
+  [style*="background-color:#fff"], [style*="background-color: #fff"],
+  [style*="background:white"], [style*="background-color: white"] {
+    background-color: var(--ctp-base) !important;
+  }
+
+  /* ---------- Scrollbar ---------- */
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--ctp-base) !important; }
+  ::-webkit-scrollbar-thumb { background: var(--ctp-surface2) !important; border-radius: 6px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--ctp-overlay0) !important; }
+
+/* ===== v2 fixes: page header, antd v3 select, workbench icon tiles ===== */
+
+  .ant-page-header, .ant-page-header-ghost, .ant-pro-page-header-wrap,
+  .ant-page-header-content, .ant-page-header-footer {
+    background: var(--ctp-base) !important;
+    color: var(--ctp-text) !important;
+    border-color: var(--ctp-surface1) !important;
+  }
+  .ant-page-header-heading-title, .ant-page-header-heading-sub-title,
+  .ant-page-header-heading-extra, .ant-page-header-footer, .ant-page-header-content {
+    color: var(--ctp-text) !important;
+  }
+  .ant-breadcrumb, .ant-breadcrumb > span, .ant-breadcrumb-link,
+  .ant-breadcrumb a, .ant-breadcrumb > span:last-child, .ant-breadcrumb > span:last-child a {
+    color: var(--ctp-subtext1) !important;
+  }
+  .ant-breadcrumb > span:last-child, .ant-breadcrumb > span:last-child a { color: var(--ctp-text) !important; }
+  .ant-breadcrumb a:hover { color: var(--ctp-mauve) !important; }
+  .ant-breadcrumb-separator { color: var(--ctp-overlay1) !important; }
+
+  /* antd v3 Select */
+  .ant-select-selection {
+    background-color: var(--ctp-mantle) !important;
+    border-color: var(--ctp-surface2) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-select-selection:hover, .ant-select-selection:focus,
+  .ant-select-focused .ant-select-selection, .ant-select-open .ant-select-selection,
+  .ant-select-enabled .ant-select-selection:hover {
+    border-color: var(--ctp-mauve) !important;
+    box-shadow: none !important;
+  }
+  .ant-select-selection__rendered, .ant-select-selection-selected-value { color: var(--ctp-text) !important; }
+  .ant-select-selection__placeholder { color: var(--ctp-overlay1) !important; }
+  .ant-select-arrow, .ant-select-selection__clear, .ant-select-selection__choice__remove { color: var(--ctp-overlay1) !important; }
+  .ant-select-search__field { background: transparent !important; color: var(--ctp-text) !important; }
+  .ant-select-search__field::placeholder { color: var(--ctp-overlay1) !important; }
+  .ant-select-disabled .ant-select-selection,
+  .ant-select-disabled .ant-select-selection:hover {
+    background-color: var(--ctp-surface0) !important;
+    border-color: var(--ctp-surface1) !important;
+    color: var(--ctp-overlay1) !important;
+  }
+  .ant-select-disabled .ant-select-selection-selected-value { color: var(--ctp-overlay1) !important; }
+  .ant-select-selection--multiple .ant-select-selection__choice {
+    background-color: var(--ctp-surface0) !important;
+    border-color: var(--ctp-surface2) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-select-dropdown {
+    background-color: var(--ctp-mantle) !important;
+    border-color: var(--ctp-surface1) !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,.45) !important;
+  }
+  .ant-select-dropdown-menu-item { color: var(--ctp-text) !important; }
+  .ant-select-dropdown-menu-item:hover, .ant-select-dropdown-menu-item-active {
+    background-color: var(--ctp-surface0) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-select-dropdown-menu-item-selected {
+    background-color: var(--ctp-surface1) !important;
+    color: var(--ctp-mauve) !important;
+    font-weight: 500 !important;
+  }
+  .ant-select-dropdown-menu-item-disabled { color: var(--ctp-overlay0) !important; }
+  .ant-select-dropdown-menu-item-group-title { color: var(--ctp-subtext0) !important; }
+  .ant-select-dropdown-search .ant-select-search__field {
+    background: var(--ctp-base) !important;
+    border-color: var(--ctp-surface2) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-select-tree li .ant-select-tree-node-content-wrapper { color: var(--ctp-text) !important; }
+  .ant-select-tree li .ant-select-tree-node-content-wrapper:hover { background-color: var(--ctp-surface0) !important; }
+  .ant-select-tree li .ant-select-tree-node-content-wrapper.ant-select-tree-node-selected {
+    background-color: var(--ctp-surface1) !important;
+    color: var(--ctp-mauve) !important;
+  }
+
+  /* other antd v3 bits */
+  .ant-input-group-addon, .ant-input-number-handler-wrap, .ant-input-number-handler {
+    background: var(--ctp-surface0) !important;
+    border-color: var(--ctp-surface2) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-input-number-handler-down { border-top-color: var(--ctp-surface2) !important; }
+  .ant-input[disabled], .ant-input-disabled, textarea.ant-input[disabled] {
+    background: var(--ctp-surface0) !important;
+    color: var(--ctp-overlay1) !important;
+    border-color: var(--ctp-surface1) !important;
+  }
+  .ant-calendar-picker-input.ant-input { background: var(--ctp-mantle) !important; color: var(--ctp-text) !important; }
+  .ant-calendar-picker-icon, .ant-calendar-picker-clear, .ant-calendar-range-picker-separator { color: var(--ctp-overlay1) !important; }
+  .ant-form-item, .ant-form-item-control, .ant-form-item-children { color: var(--ctp-text) !important; }
+  .ant-form-explain, .ant-form-item-explain { color: var(--ctp-subtext0) !important; }
+
+  /* Workbench icon tiles: kill the white box, use pastel icon colors */
+  .antd-pro-pages-workbench-index-iconBox {
+    background-color: var(--ctp-surface0) !important;
+    border: 1px solid var(--ctp-surface1) !important;
+    box-shadow: none !important;
+  }
+  .antd-pro-pages-workbench-index-cardPanel:nth-of-type(1) .antd-pro-pages-workbench-index-iconBox { color: var(--ctp-blue) !important; }
+  .antd-pro-pages-workbench-index-cardPanel:nth-of-type(2) .antd-pro-pages-workbench-index-iconBox { color: var(--ctp-green) !important; }
+  .antd-pro-pages-workbench-index-cardPanel:nth-of-type(3) .antd-pro-pages-workbench-index-iconBox { color: var(--ctp-yellow) !important; }
+  .antd-pro-pages-workbench-index-cardPanel:nth-of-type(4) .antd-pro-pages-workbench-index-iconBox { color: var(--ctp-peach) !important; }
+  .antd-pro-pages-workbench-index-cardPanel {
+    background-color: var(--ctp-mantle) !important;
+  }
+  .antd-pro-pages-workbench-index-cardPanel:nth-of-type(2) { background-color: rgba(166,218,149,.10) !important; }
+  .antd-pro-pages-workbench-index-cardPanel:nth-of-type(3) { background-color: rgba(238,212,159,.10) !important; }
+  .antd-pro-pages-workbench-index-cardPanel:nth-of-type(4) { background-color: rgba(245,169,127,.10) !important; }
+
+/* ===== v3 fixes: breadcrumb wrapper, table row bg, inline tags, workbench text colors ===== */
+
+  .ant-pro-page-header-wrap-page-header-warp,
+  [class*="page-header-warp"], [class*="page-header-wrap"] {
+    background: var(--ctp-base) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-pro-page-header-wrap-page-header-warp .ant-breadcrumb,
+  .ant-pro-page-header-wrap-page-header-warp .ant-breadcrumb a,
+  .ant-pro-page-header-wrap-page-header-warp .ant-breadcrumb > span,
+  .ant-pro-page-header-wrap-page-header-warp .ant-breadcrumb > span:last-child,
+  .ant-pro-page-header-wrap-page-header-warp .ant-breadcrumb > span:last-child a {
+    color: var(--ctp-subtext1) !important;
+  }
+  .ant-pro-page-header-wrap-page-header-warp .ant-breadcrumb > span:last-child,
+  .ant-pro-page-header-wrap-page-header-warp .ant-breadcrumb > span:last-child a {
+    color: var(--ctp-text) !important;
+  }
+
+  /* table row backgrounds */
+  .ant-table-thead > tr { background: var(--ctp-surface0) !important; }
+  .ant-table-tbody > tr, .ant-table tr { background-color: transparent !important; }
+  .ant-table-thead > tr > th { background: var(--ctp-surface0) !important; }
+  .ant-table-tbody > tr > td { background: var(--ctp-base) !important; }
+  .ant-table-tbody > tr:hover > td { background: var(--ctp-surface0) !important; }
+
+  /* workbench card text / number colors -> pastel */
+  .antd-pro-pages-workbench-index-blueBox,
+  .antd-pro-pages-workbench-index-blueBox .antd-pro-pages-workbench-index-count,
+  .antd-pro-pages-workbench-index-blueBox p { color: var(--ctp-blue) !important; }
+  .antd-pro-pages-workbench-index-greenBox,
+  .antd-pro-pages-workbench-index-greenBox .antd-pro-pages-workbench-index-count,
+  .antd-pro-pages-workbench-index-greenBox p { color: var(--ctp-green) !important; }
+  .antd-pro-pages-workbench-index-yellowBox,
+  .antd-pro-pages-workbench-index-yellowBox .antd-pro-pages-workbench-index-count,
+  .antd-pro-pages-workbench-index-yellowBox p { color: var(--ctp-yellow) !important; }
+  .antd-pro-pages-workbench-index-orangeBox,
+  .antd-pro-pages-workbench-index-orangeBox .antd-pro-pages-workbench-index-count,
+  .antd-pro-pages-workbench-index-orangeBox p { color: var(--ctp-peach) !important; }
+  .antd-pro-pages-workbench-index-redBox,
+  .antd-pro-pages-workbench-index-redBox .antd-pro-pages-workbench-index-count,
+  .antd-pro-pages-workbench-index-redBox p { color: var(--ctp-red) !important; }
+  .antd-pro-pages-workbench-index-violetBox,
+  .antd-pro-pages-workbench-index-violetBox .antd-pro-pages-workbench-index-count,
+  .antd-pro-pages-workbench-index-violetBox p { color: var(--ctp-mauve) !important; }
+
+  /* inline-styled status tags (colored spans inside tables) */
+  [style*="background: rgb(252, 235, 236)"] {
+    background-color: rgba(237,135,150,.16) !important;
+    color: var(--ctp-red) !important;
+  }
+  [style*="background: rgb(229, 247, 241)"] {
+    background-color: rgba(166,218,149,.15) !important;
+    color: var(--ctp-green) !important;
+  }
+  [style*="background: rgb(234, 240, 255)"] {
+    background-color: rgba(138,173,244,.15) !important;
+    color: var(--ctp-blue) !important;
+  }
+  [style*="background: rgb(255, 251, 230)"] {
+    background-color: rgba(238,212,159,.15) !important;
+    color: var(--ctp-yellow) !important;
+  }
+  [style*="background: rgb(255, 240, 246)"], [style*="background: rgb(255, 244, 232)"] {
+    background-color: rgba(245,169,127,.15) !important;
+    color: var(--ctp-peach) !important;
+  }
+
+  /* generic inline white background fallback */
+  [style*="background: rgb(255, 255, 255)"], [style*="background-color: rgb(255, 255, 255)"],
+  [style*="background:#fff"], [style*="background: #fff"],
+  [style*="background-color:#fff"], [style*="background-color: #fff"] {
+    background-color: var(--ctp-base) !important;
+  }
+
+/* ===== v4 fixes: default body/form/radio label colors ===== */
+
+  body, #root, .ant-layout, .ant-layout-content, .ant-layout-body,
+  .ant-form, .ant-form-item, .ant-form-item-control, .ant-form-item-children,
+  .ant-radio-group, .ant-radio-wrapper, .ant-radio-button-wrapper,
+  .ant-checkbox-wrapper, .ant-checkbox-group,
+  .ant-radio-wrapper > span:not(.ant-radio),
+  .ant-checkbox-wrapper > span:not(.ant-checkbox) {
+    color: var(--ctp-text) !important;
+  }
+  .ant-radio-wrapper:hover > span:not(.ant-radio),
+  .ant-radio-wrapper:hover, .ant-checkbox-wrapper:hover { color: var(--ctp-text) !important; }
+  .ant-radio-wrapper-checked > span:not(.ant-radio),
+  .ant-radio-wrapper.ant-radio-wrapper-checked { color: var(--ctp-mauve) !important; }
+  .ant-radio-button-wrapper-checked { color: var(--ctp-mauve) !important; border-color: var(--ctp-mauve) !important; }
+
+/* ===== v5 fixes: inline dark text colors ===== */
+
+  [style*="color: rgb(85, 85, 85)"], [style*="color: rgb(102, 102, 102)"],
+  [style*="color: rgb(136, 136, 136)"], [style*="color: rgb(153, 153, 153)"],
+  [style*="color: rgb(51, 51, 51)"], [style*="color: rgb(0, 0, 0)"],
+  [style*="color:#555"], [style*="color: #555"], [style*="color:#666"], [style*="color: #666"],
+  [style*="color:#333"], [style*="color: #333"], [style*="color:#999"], [style*="color: #999"] {
+    color: var(--ctp-subtext1) !important;
+  }
+  [style*="color: rgb(50, 111, 255)"], [style*="color: rgb(51, 111, 255)"] {
+    color: var(--ctp-blue) !important;
+  }
+
+
+/* ===== v6 fixes: custom page classes & inline dark colors & watermark ===== */
+
+.antd-pro-components-global-header-index-action,
+.antd-pro-components-global-header-index-dark,
+.antd-pro-components-global-header-index-right,
+.antd-pro-components-n-file-upload-index-nFileUpload,
+.antd-pro-components-n-file-upload-index-toast,
+.antd-pro-pages-class-manage-chess-classes-list-index-disabledPageItem,
+.antd-pro-pages-class-manage-level-manage-index-rowValue,
+.antd-pro-pages-class-manage-level-manage-index-selectLabel,
+.antd-pro-pages-class-manage-live-classroom-garge-classes-index-disabledPageItem,
+.antd-pro-pages-class-manage-live-classroom-garge-classes-index-item,
+.antd-pro-pages-class-manage-live-classroom-garge-classes-index-label,
+.antd-pro-pages-class-manage-mega-classes-list-index-disabledPageItem,
+.antd-pro-pages-course-recommend-manage-audit-course-recommend-detail-index-title,
+.antd-pro-pages-course-recommend-manage-audit-course-recommend-index-selectLabel,
+.antd-pro-pages-entrance-manage-entrance-rule-config-index-selectLabel,
+.antd-pro-pages-entrance-manage-entrance-teacher-index-selectLabel,
+.antd-pro-pages-leave-manage-class-transfer-approval-class-transfer-detail-index-classesLevelDesc,
+.antd-pro-pages-leave-manage-class-transfer-approval-class-transfer-detail-index-gradeGroupDesc,
+.antd-pro-pages-leave-manage-class-transfer-approval-class-transfer-detail-index-lessonName,
+.antd-pro-pages-leave-manage-class-transfer-approval-class-transfer-detail-index-reminder,
+.antd-pro-pages-leave-manage-components-index-reminder,
+.antd-pro-pages-leave-manage-leave-approval-index-selectLabel,
+.antd-pro-pages-leave-manage-leave-approval-leave-add-index-lessonName,
+.antd-pro-pages-leave-manage-leave-approval-leave-add-index-selectLabel,
+.antd-pro-pages-leave-manage-leave-approval-leave-detail-index-classesLevelDesc,
+.antd-pro-pages-leave-manage-leave-approval-leave-detail-index-gradeGroupDesc,
+.antd-pro-pages-leave-manage-leave-approval-leave-detail-index-lessonName,
+.antd-pro-pages-leave-manage-leave-approval-leave-detail-index-reminder,
+.antd-pro-pages-leave-manage-leave-approval-leave-detail-index-subTitle,
+.antd-pro-pages-leave-manage-un-replace-classroom-index-classesLevelDesc,
+.antd-pro-pages-leave-manage-un-replace-classroom-index-lessonName,
+.antd-pro-pages-leave-manage-un-replace-classroom-index-replaceClassroom,
+.antd-pro-pages-live-room-live-center-index-selectLabel,
+.antd-pro-pages-teacher-manage-teacher-detail-components-teacher-tags-tagDesc,
+.antd-pro-pages-teacher-manage-teacher-detail-components-teacher-tags-tagTypeDesc,
+.antd-pro-pages-teacher-manage-teacher-detail-components-teacher-tags-teacherTags,
+.antd-pro-pages-teacher-manage-teacher-detail-components-teacher-tags-teachersDesc,
+.antd-pro-pages-teacher-manage-teacher-detail-index-detailContent,
+.antd-pro-pages-teacher-manage-teacher-detail-index-detailLongTitle,
+.antd-pro-pages-teacher-manage-teacher-detail-index-detailRow,
+.antd-pro-pages-teacher-manage-teacher-detail-index-detailTitle,
+.antd-pro-pages-teacher-manage-teacher-detail-index-detailTitleEn,
+.antd-pro-pages-teacher-manage-teacher-detail-index-firstTitle,
+.antd-pro-pages-teacher-manage-teacher-detail-index-selectLabel,
+.antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard,
+.antd-pro-pages-teacher-salary-class-hour-conversion-index-firstTitle,
+.antd-pro-pages-teacher-salary-class-hour-conversion-index-selectLabel,
+.antd-pro-pages-teacher-salary-class-hour-conversion-index-titleRow,
+.antd-pro-pages-teacher-salary-classroom-violation-create-index-classroomViolationCreate,
+.antd-pro-pages-teacher-salary-classroom-violation-create-index-tips,
+.antd-pro-pages-teacher-salary-classroom-violation-detail-index-subTitle,
+.antd-pro-pages-teacher-salary-follow-motivation-follow-motivation-detail-style-cardTitle,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-config-detail-index-btnDelete,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-config-detail-index-classesStrategyConfigDetail,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-config-detail-index-classesStrategyConfigSetting,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-config-detail-index-content,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-config-detail-index-currenConfig,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-config-detail-index-header,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-config-detail-index-record,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-config-detail-index-title,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-config-detail-index-waitingRecord,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-cardTitle,
+.antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-detailPageTitle,
+.antd-pro-pages-timetable-manage-class-schedule-components-filter-form-filterForm,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-cancelIcon,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-detailLabel,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-detailValue,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-displayText,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-innerBlockTitle,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-nameDisplayContainer,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-nameEditContainer,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-priorityDesc,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-priorityIndex,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-priorityTitle,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-progressConfigMeta,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-progressConfigTitle,
+.antd-pro-pages-timetable-manage-class-schedule-edit-index-rollingRhythmText,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-baseRules,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-cancelIcon,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-card,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-classesMax,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-closeRuleContainer,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-closeRuleTip,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-dropdownTip,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-editTemplateContainer,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-form,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-formItemTip,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-inputTip,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-labelTip,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-nameDisplayContainer,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-nameEditContainer,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-optionalRules,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-ruleItem,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-ruleTip,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-startClassTimeItemLabel,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-subSectionTitle,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-templateName,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-thresholdItem,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-addrules,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-disabled,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-extFields,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-extItem,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-extLabel,
+.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-extText,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-config-detail-index-btnDelete,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-config-detail-index-classesStrategyConfigDetail,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-config-detail-index-classesStrategyConfigSetting,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-config-detail-index-content,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-config-detail-index-currenConfig,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-config-detail-index-header,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-config-detail-index-record,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-config-detail-index-title,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-config-detail-index-waitingRecord,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-cardTitle,
+.antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-detailPageTitle,
+.antd-pro-pages-timetable-manage-classes-time-conversion-plan-detail-index-desc,
+.antd-pro-pages-timetable-manage-classes-time-conversion-plan-detail-index-item,
+.antd-pro-pages-timetable-manage-classes-time-conversion-plan-detail-index-text,
+.antd-pro-pages-timetable-manage-classes-time-conversion-plan-detail-index-title,
+.antd-pro-pages-timetable-manage-classes-time-conversion-plan-detail-index-value,
+.antd-pro-pages-timetable-manage-classes-time-conversion-plan-index-selectLabel,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-edit-schedule-modal-dayColumn,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-edit-schedule-modal-dayHeader,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-edit-schedule-modal-editScheduleModal,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-edit-schedule-modal-scheduleGrid,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-edit-schedule-modal-unsupportedHint,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-cancelIcon,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-editTemplateContainer,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-form,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-nameDisplayContainer,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-nameEditContainer,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-previewHint,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-previewSection,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-scheduleDisplay,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-scheduleTextEmpty,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-startClassTimeItem,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-startClassTimeItemLabel,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-index-templateName,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-add-progress-modal-addProgressModal,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-add-progress-modal-scheduleDisplay,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-add-progress-modal-scheduleEmpty,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-add-progress-modal-scheduleHeader,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-add-progress-modal-scheduleLabel,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-add-progress-modal-scheduleSection,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-index-desc,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-index-progressItemMeta,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-index-progressItemTitle,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-countText,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-modalContainer,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-rhythmText,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-scheduleLabel,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-startClassTimeItemLabel,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-classDate,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-classItem,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-classNumber,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-classesList,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-periodDateRange,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-periodHeader,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-periodSection,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-periodTitle,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-previewTitle,
+.antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-schedulePreview,
+.antd-pro-pages-timetable-manage-holiday-index-selectLabel,
+.antd-pro-pages-timetable-manage-periodic-plan-detail-components-lesson-list-modal-content,
+.antd-pro-pages-timetable-manage-periodic-plan-detail-components-student-list-modal-label,
+.antd-pro-pages-timetable-manage-periodic-plan-detail-index-baseInfoContent,
+.antd-pro-pages-timetable-manage-periodic-plan-index-periodicPlanList,
+.antd-pro-pages-timetable-manage-progress-index-selectLabel,
+.antd-pro-pages-timetable-manage-schedule-manage-course-index-selectLabel,
+.antd-pro-pages-timetable-manage-schedule-manage-create-repair-schedule-components-file-upload-index-FileUpload,
+.antd-pro-pages-timetable-manage-schedule-manage-create-repair-schedule-components-file-upload-index-content,
+.antd-pro-pages-timetable-manage-schedule-manage-create-repair-schedule-components-file-upload-index-toast,
+.antd-pro-pages-timetable-manage-schedule-manage-index-scheduleItemContent,
+.antd-pro-pages-timetable-manage-school-calendar-compontents-index-bodyView,
+.antd-pro-pages-timetable-manage-school-calendar-compontents-index-calendarBody,
+.antd-pro-pages-timetable-manage-school-calendar-compontents-index-calendarHeader,
+.antd-pro-pages-timetable-manage-school-calendar-compontents-index-headerItem,
+.antd-pro-pages-timetable-manage-school-calendar-compontents-index-headerView,
+.antd-pro-pages-timetable-manage-school-calendar-compontents-index-monthCell,
+.antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-planHead,
+.antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-scheduleItemContent,
+.antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-teacherCell,
+.antd-pro-pages-timetable-manage-supply-quota-detail-index-subTitle,
+.antd-pro-pages-timetable-manage-supply-quota-detail-index-supplyQuotaDetail,
+.antd-pro-pages-tool-manage-course-scope-task-detail-index-infoValue,
+.antd-pro-pages-tool-manage-course-scope-task-detail-index-statusFlag,
+.antd-pro-pages-tool-manage-data-isolate-config-data-isolate-config-detail-file-upload-index-FileUpload,
+.antd-pro-pages-tool-manage-data-isolate-config-data-isolate-config-detail-file-upload-index-content,
+.antd-pro-pages-tool-manage-data-isolate-config-data-isolate-config-detail-file-upload-index-toast,
+.antd-pro-pages-tool-manage-task-detail-index-infoValue,
+.antd-pro-pages-tool-manage-task-detail-index-statusFlag,
+.antd-pro-pages-tool-manage-task-list-components-index-selectLabel {
+    color: var(--ctp-subtext1) !important;
+  }
+
+  /* custom label classes (all selectLabel/detailLabel/titleRow variants) */
+  [class*="-selectLabel"], [class*="-detailLabel"], [class*="-titleRow"],
+  [class*="-sectionTitle"], [class*="-cardTitle"], [class*="-subTitle"] {
+    color: var(--ctp-subtext1) !important;
+  }
+
+  /* inline dark text colors (rgba / rgb / hex) */
+  [style*="color: rgba(0, 0, 0, 0.85)"], [style*="color: rgba(0, 0, 0, 0.65)"],
+  [style*="color: rgba(0, 0, 0, 0.45)"], [style*="color: rgba(0, 0, 0, 0.25)"],
+  [style*="color: rgba(0,0,0,0.85)"], [style*="color: rgba(0,0,0,0.65)"],
+  [style*="color: rgba(0,0,0,0.45)"], [style*="color: rgba(0,0,0,0.25)"],
+  [style*="color: rgb(34, 34, 34)"], [style*="color: rgb(0, 0, 0)"],
+  [style*="color: rgb(51, 51, 51)"], [style*="color: rgb(85, 85, 85)"],
+  [style*="color: rgb(102, 102, 102)"], [style*="color: rgb(136, 136, 136)"],
+  [style*="color: rgb(153, 153, 153)"], [style*="color: rgb(187, 187, 187)"],
+  [style*="color:#222"], [style*="color: #222"], [style*="color:#333"], [style*="color: #333"],
+  [style*="color:#555"], [style*="color: #555"], [style*="color:#666"], [style*="color: #666"],
+  [style*="color:#888"], [style*="color: #888"], [style*="color:#999"], [style*="color: #999"] {
+    color: var(--ctp-subtext1) !important;
+  }
+
+  /* antd v3 radio buttons (常规档期 etc.) */
+  .ant-radio-button-wrapper {
+    background: var(--ctp-surface0) !important;
+    border-color: var(--ctp-surface2) !important;
+    color: var(--ctp-subtext1) !important;
+  }
+  .ant-radio-button-wrapper:hover { color: var(--ctp-mauve) !important; }
+  .ant-radio-button-wrapper-checked,
+  .ant-radio-button-wrapper-checked:hover,
+  .ant-radio-button-wrapper-checked:focus {
+    background: rgba(198,160,246,.16) !important;
+    border-color: var(--ctp-mauve) !important;
+    color: var(--ctp-mauve) !important;
+    box-shadow: none !important;
+  }
+  .ant-radio-button-wrapper:not(:first-child)::before { background-color: var(--ctp-surface2) !important; }
+
+  /* watermark overlay: make it much fainter */
+  div[style*="pointer-events: none"][style*="data:image/svg+xml"],
+  div[style*="z-index: 1000"][style*="data:image/svg+xml"] {
+    opacity: 0.10 !important;
+  }
+
+
+
+/* ===== v7 fixes: custom page light backgrounds, timepicker, inline background-color tags ===== */
+
+  .antd-pro-components-global-header-header-dropdown-index-container>* { background-color: var(--ctp-base) !important; }
+  .antd-pro-components-n-file-upload-index-nFileUpload .antd-pro-components-n-file-upload-index-form .antd-pro-components-n-file-upload-index-fileItem:hover { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-class-manage-chess-classes-list-index-disabledPageItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-class-manage-live-classroom-garge-classes-index-disabledPageItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-class-manage-mega-classes-list-index-disabledPageItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-course-recommend-manage-audit-course-recommend-detail-index-detailItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-schedule-manage-hot-schedule-recommend-detail-index-buttonCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-approval-style\.css-card { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-footer { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-absentStyle td { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-absentStyle td:first-child { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-absentStyle td:last-child { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-absentStyle td:nth-child(11) { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-addColAbsent td { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-addColAbsent td:first-child { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-addColAbsent td:last-child { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-addColAbsent td:nth-child(12) { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-thead tr:not(:first-child) { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-thead tr:not(:first-child) th { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-salary-working-hour-manage-index-form-table-tips { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-buttonCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-category { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-detailCategory { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-detailPageTitle { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-innerBlock { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-progressConfigItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-rollingRhythmItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-rollingRhythmTag { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-addrules { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-addrules.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-disabled { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-addrules.antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-disabled:hover { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-addrules:hover { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-defaultItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-extFields { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-sortableItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-buttonCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-category { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-detailCategory { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-detailPageTitle { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-index-progressItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-rhythmCard { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-scrollContainer::-webkit-scrollbar-thumb { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-scrollContainer::-webkit-scrollbar-track { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-slotGroup { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-rhythmRow { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-rhythmTag { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-rollingScheduleContainer { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-startClassTimeItemLabel { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-schedulePreview { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-schedulePreview .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-periodSection { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-periodic-plan-detail-components-lesson-list-modal-tag { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-schedule-manage-index-scheduleCreate .antd-pro-pages-timetable-manage-schedule-manage-index-fixedBottomCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-schedule-manage-index-scheduleItemLabel { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-school-calendar-compontents-index-calendarBody { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-planHead { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-scheduleItemLabel { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-teacherCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-workbench-index-iconBox { background-color: var(--ctp-base) !important; }
+  th.antd-pro-pages-tool-manage-class-batch-task-detail-class-tools-class-tools-sub-th { background-color: var(--ctp-base) !important; }
+
+  /* antd v3 time picker */
+  .ant-time-picker-input, .ant-time-picker-input:hover, .ant-time-picker-input:focus {
+    background: var(--ctp-mantle) !important;
+    color: var(--ctp-text) !important;
+    border-color: var(--ctp-surface2) !important;
+  }
+  .ant-time-picker-input::placeholder { color: var(--ctp-overlay1) !important; }
+  .ant-time-picker-icon, .ant-time-picker-clear { color: var(--ctp-overlay1) !important; }
+  .ant-time-picker-panel, .ant-time-picker-panel-inner, .ant-time-picker-panel-input-wrap,
+  .ant-time-picker-panel-narrow, .ant-time-picker-panel-select, .ant-time-picker-panel-combobox {
+    background: var(--ctp-mantle) !important;
+    border-color: var(--ctp-surface1) !important;
+    color: var(--ctp-text) !important;
+  }
+  .ant-time-picker-panel-input { background: var(--ctp-base) !important; color: var(--ctp-text) !important; }
+  .ant-time-picker-panel-select li { color: var(--ctp-text) !important; }
+  .ant-time-picker-panel-select li:hover { background: var(--ctp-surface0) !important; }
+  .ant-time-picker-panel-select li-selected, .ant-time-picker-panel-select li-selected:hover {
+    background: var(--ctp-surface1) !important;
+    color: var(--ctp-mauve) !important;
+  }
+  .ant-time-picker-panel-addon, .ant-time-picker-panel-header { border-color: var(--ctp-surface1) !important; color: var(--ctp-text) !important; }
+
+  /* inline background-color tags (covers both background and background-color props) */
+  [style*="background-color: rgb(252, 235, 236)"], [style*="background: rgb(252, 235, 236)"] {
+    background-color: rgba(237,135,150,.16) !important; color: var(--ctp-red) !important;
+  }
+  [style*="background-color: rgb(229, 247, 241)"], [style*="background: rgb(229, 247, 241)"] {
+    background-color: rgba(166,218,149,.15) !important; color: var(--ctp-green) !important;
+  }
+  [style*="background-color: rgb(234, 240, 255)"], [style*="background: rgb(234, 240, 255)"] {
+    background-color: rgba(138,173,244,.15) !important; color: var(--ctp-blue) !important;
+  }
+  [style*="background-color: rgb(255, 251, 230)"], [style*="background: rgb(255, 251, 230)"] {
+    background-color: rgba(238,212,159,.15) !important; color: var(--ctp-yellow) !important;
+  }
+  [style*="background-color: rgb(225, 249, 248)"], [style*="background: rgb(225, 249, 248)"] {
+    background-color: rgba(139,213,202,.15) !important; color: var(--ctp-teal) !important;
+  }
+  [style*="background-color: rgb(255, 240, 246)"], [style*="background: rgb(255, 240, 246)"],
+  [style*="background-color: rgb(255, 244, 232)"], [style*="background: rgb(255, 244, 232)"] {
+    background-color: rgba(245,169,127,.15) !important; color: var(--ctp-peach) !important;
+  }
+  [style*="background-color: rgb(249, 240, 255)"], [style*="background: rgb(249, 240, 255)"] {
+    background-color: rgba(198,160,246,.15) !important; color: var(--ctp-mauve) !important;
+  }
+  [style*="background-color: rgb(255, 255, 255)"], [style*="background: rgb(255, 255, 255)"],
+  [style*="background-color: #fff"], [style*="background-color: #ffffff"],
+  [style*="background: #fff"], [style*="background: #ffffff"],
+  [style*="background-color: white"], [style*="background: white"] {
+    background-color: var(--ctp-base) !important;
+  }
+
+
+
+/* ===== v8 fixes: vendors.css custom page light backgrounds ===== */
+
+  .antd-pro-components-calendar-index-calendarBody { background-color: var(--ctp-base) !important; }
+  .antd-pro-components-calendar-index-calendarBody .antd-pro-components-calendar-index-bodyView .antd-pro-components-calendar-index-bodyColumn.antd-pro-components-calendar-index-active { background-color: var(--ctp-base) !important; }
+  .antd-pro-components-calendar-index-calendarBody .antd-pro-components-calendar-index-bodyView .antd-pro-components-calendar-index-monthCell.antd-pro-components-calendar-index-active { background-color: var(--ctp-base) !important; }
+  .antd-pro-components-global-header-header-dropdown-index-container>* { background-color: var(--ctp-base) !important; }
+  .antd-pro-components-n-file-upload-index-nFileUpload .antd-pro-components-n-file-upload-index-form .antd-pro-components-n-file-upload-index-fileItem:hover { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-class-manage-chess-classes-list-index-disabledPageItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-class-manage-index-disabledPageItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-class-manage-live-classroom-garge-classes-index-disabledPageItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-class-manage-mega-classes-list-index-disabledPageItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-course-manage-components-index-content .ant-table-thead tr th { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-course-manage-components-index-multipleTitle { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-course-manage-components-index-uploadView .ant-upload-select-picture-card { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-course-manage-components-index-videoUploadView { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-course-recommend-manage-audit-course-recommend-detail-index-detailItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-schedule-manage-hot-schedule-recommend-detail-index-buttonCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-approval-style\.css-card { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-approval-teacher-input-style\.css-card { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-footer { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-absentStyle td { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-absentStyle td:first-child { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-absentStyle td:last-child { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-absentStyle td:nth-child(11) { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-addColAbsent td { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-addColAbsent td:first-child { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-addColAbsent td:last-child { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-tbody .antd-pro-pages-teacher-manage-teacher-rank-detail-index-addColAbsent td:nth-child(12) { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-thead tr:not(:first-child) { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-thead tr:not(:first-child) th { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-time-table-compontents-index-monthClassCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-time-table-compontents-index-weekClassCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-manage-teacher-time-table-index-container { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-teacher-salary-working-hour-manage-index-form-table-tips { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-buttonCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-category { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-detailCategory { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-detailPageTitle { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-innerBlock { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-progressConfigItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-rollingRhythmItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-rollingRhythmTag { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-addrules { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-addrules:hover { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-defaultItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-extFields { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-priority-rules-sortableItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-buttonCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-category { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-detailCategory { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-detailPageTitle { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-index-progressItem { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-rhythmCard { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-scrollContainer::-webkit-scrollbar-thumb { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-scrollContainer::-webkit-scrollbar-track { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-slotGroup { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-rhythmRow { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-rhythmTag { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-rollingScheduleContainer { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-startClassTimeItemLabel { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-schedule-preview-schedulePreview { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-periodic-plan-detail-components-lesson-list-modal-tag { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-schedule-manage-index-scheduleCreate .antd-pro-pages-timetable-manage-schedule-manage-index-fixedBottomCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-schedule-manage-index-scheduleItemLabel { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-school-calendar-compontents-index-calendarBody { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-planHead { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-scheduleItemLabel { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-teacherCell { background-color: var(--ctp-base) !important; }
+  .antd-pro-pages-workbench-index-iconBox { background-color: var(--ctp-base) !important; }
+  th.antd-pro-pages-tool-manage-class-batch-task-detail-class-tools-class-tools-sub-th { background-color: var(--ctp-base) !important; }
+  .ant-pro-global-header .antd-pro-components-global-header-index-dark .antd-pro-components-global-header-index-action { color: var(--ctp-subtext1) !important; }
+  .ant-pro-global-header .antd-pro-components-global-header-index-dark .antd-pro-components-global-header-index-action>i { color: var(--ctp-subtext1) !important; }
+  .antd-pro-components-calendar-index-calendarBody .antd-pro-components-calendar-index-bodyView .antd-pro-components-calendar-index-monthCell { color: var(--ctp-subtext1) !important; }
+  .antd-pro-components-calendar-index-calendarHeader .antd-pro-components-calendar-index-headerView .antd-pro-components-calendar-index-headerItem { color: var(--ctp-subtext1) !important; }
+  .antd-pro-components-global-header-index-right .antd-pro-components-global-header-index-action>i { color: var(--ctp-subtext1) !important; }
+  .antd-pro-components-index-item { color: var(--ctp-subtext1) !important; }
+  .antd-pro-components-index-label { color: var(--ctp-subtext1) !important; }
+  .antd-pro-components-n-file-upload-index-nFileUpload .antd-pro-components-n-file-upload-index-toast { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-class-manage-chess-classes-list-index-disabledPageItem { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-class-manage-index-disabledPageItem { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-class-manage-index-item { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-class-manage-index-label { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-class-manage-level-manage-index-rowValue { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-class-manage-level-manage-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-class-manage-live-classroom-garge-classes-index-disabledPageItem { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-class-manage-live-classroom-garge-classes-index-item { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-class-manage-live-classroom-garge-classes-index-label { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-class-manage-mega-classes-list-index-disabledPageItem { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-course-manage-components-index-remark .antd-pro-pages-course-manage-components-index-remarkContent { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-course-recommend-manage-audit-course-recommend-detail-index-title { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-course-recommend-manage-audit-course-recommend-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-entrance-manage-entrance-rule-config-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-entrance-manage-entrance-teacher-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-class-transfer-approval-class-transfer-detail-index-classesLevelDesc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-class-transfer-approval-class-transfer-detail-index-gradeGroupDesc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-class-transfer-approval-class-transfer-detail-index-lessonName { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-class-transfer-approval-class-transfer-detail-index-reminder { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-components-index-reminder { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-leave-approval-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-leave-approval-leave-add-index-lessonName { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-leave-approval-leave-add-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-leave-approval-leave-detail-index-classesLevelDesc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-leave-approval-leave-detail-index-gradeGroupDesc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-leave-approval-leave-detail-index-lessonName { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-leave-approval-leave-detail-index-reminder { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-leave-approval-leave-detail-index-subTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-un-replace-classroom-index-replaceClassroom .antd-pro-pages-leave-manage-un-replace-classroom-index-classesLevelDesc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-leave-manage-un-replace-classroom-index-replaceClassroom .antd-pro-pages-leave-manage-un-replace-classroom-index-lessonName { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-live-room-live-center-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-schedule-manage-schedule-template-index-rowValue { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-schedule-manage-schedule-template-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-approval-teacher-input-style\.css-title { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-approval-teacher-input-timeline-style\.css-text { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-approval-teacher-input-timeline-style\.css-title { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-detail-components-teacher-tags-teacherTags .antd-pro-pages-teacher-manage-teacher-detail-components-teacher-tags-tagDesc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-detail-components-teacher-tags-teacherTags .antd-pro-pages-teacher-manage-teacher-detail-components-teacher-tags-tagTypeDesc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-detail-components-teacher-tags-teacherTags .antd-pro-pages-teacher-manage-teacher-detail-components-teacher-tags-teachersDesc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-detail-index-detailRow .antd-pro-pages-teacher-manage-teacher-detail-index-detailContent { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-detail-index-detailRow .antd-pro-pages-teacher-manage-teacher-detail-index-detailLongTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-detail-index-detailRow .antd-pro-pages-teacher-manage-teacher-detail-index-detailTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-detail-index-detailRow .antd-pro-pages-teacher-manage-teacher-detail-index-detailTitleEn { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-detail-index-firstTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-detail-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-list-index-firstTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-list-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-list-index-titleRow { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-rank-detail-index-teacherRankCard .ant-table-thead tr:not(:first-child) { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-schedule-compontents-manage-schedule-index-row .antd-pro-pages-teacher-manage-teacher-schedule-compontents-manage-schedule-index-desc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-schedule-compontents-manage-schedule-index-row .antd-pro-pages-teacher-manage-teacher-schedule-compontents-manage-schedule-index-value { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-time-table-compontents-course-result-title { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-salary-class-hour-conversion-index-firstTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-salary-class-hour-conversion-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-salary-class-hour-conversion-index-titleRow { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-salary-classroom-violation-create-index-classroomViolationCreate .antd-pro-pages-teacher-salary-classroom-violation-create-index-tips p { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-salary-classroom-violation-detail-index-subTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-salary-follow-motivation-follow-motivation-detail-style-cardTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-cardTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-audition-class-config-audition-class-template-index-detailPageTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-components-filter-form-filterForm .ant-form-item .ant-form-item-label label { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-detailLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-detailValue { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-innerBlockTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-nameDisplayContainer .antd-pro-pages-timetable-manage-class-schedule-edit-index-displayText { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-nameEditContainer .antd-pro-pages-timetable-manage-class-schedule-edit-index-cancelIcon { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-nameEditContainer .antd-pro-pages-timetable-manage-class-schedule-edit-index-cancelIcon:hover { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-priorityDesc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-priorityIndex { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-priorityTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-progressConfigMeta { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-progressConfigTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-edit-index-rollingRhythmText { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-class-schedule-rules-template-components-edit-template-index-editTemplateContainer .ant-checkbox-disabled+span { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-cardTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-classes-strategy-config-classes-strategy-template-index-detailPageTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-classes-time-conversion-plan-detail-index-item .antd-pro-pages-timetable-manage-classes-time-conversion-plan-detail-index-desc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-classes-time-conversion-plan-detail-index-title .antd-pro-pages-timetable-manage-classes-time-conversion-plan-detail-index-text { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-classes-time-conversion-plan-detail-index-value { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-classes-time-conversion-plan-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-index-desc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-index-progressItemMeta { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-progress-detail-config-index-progressItemTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-countText { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-countText span { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-edit-rolling-schedule-modal-modalContainer .ant-tabs-nav .ant-tabs-tab { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-rhythmText { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-scheduleLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-course-plan-template-components-edit-template-rolling-detail-config-index-startClassTimeItemLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-holiday-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-periodic-plan-detail-components-lesson-list-modal-content { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-periodic-plan-detail-components-student-list-modal-label { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-periodic-plan-detail-index-baseInfoContent>div>div:first-child { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-periodic-plan-detail-index-baseInfoContent>div>div:last-child { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-periodic-plan-detail-index-baseInfoContent>div>div:last-child span { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-periodic-plan-index-periodicPlanList .ant-form-item .ant-form-item-label label { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-progress-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-schedule-manage-course-index-selectLabel { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-schedule-manage-index-scheduleItemContent { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-planHead { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-scheduleItemContent { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-short-course-activity-create-activity-index-teacherCell { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-timetable-manage-supply-quota-detail-index-supplyQuotaDetail .antd-pro-pages-timetable-manage-supply-quota-detail-index-subTitle { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-tool-manage-course-scope-task-detail-index-infoValue { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-tool-manage-course-scope-task-detail-index-statusFlag { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-tool-manage-task-detail-index-infoValue { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-tool-manage-task-detail-index-statusFlag { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-tool-manage-task-list-components-index-selectLabel { color: var(--ctp-subtext1) !important; }
+
+
+/* ===== v9 fixes: header, breadcrumb, calendar headers, schedule inline colors ===== */
+
+  .antd-pro-components-global-header-index-name,
+  .antd-pro-components-global-header-index-action,
+  .antd-pro-components-global-header-index-right,
+  .antd-pro-components-global-header-index-dark,
+  .antd-pro-components-global-header-index-name * {
+    color: var(--ctp-subtext1) !important;
+  }
+
+  .ant-breadcrumb, .ant-breadcrumb a, .ant-breadcrumb > span,
+  .ant-breadcrumb > span:last-child, .ant-breadcrumb > span:last-child a,
+  .ant-breadcrumb-link, .ant-breadcrumb-link a {
+    color: var(--ctp-subtext1) !important;
+  }
+  .ant-breadcrumb > span:last-child, .ant-breadcrumb > span:last-child a { color: var(--ctp-text) !important; }
+  .ant-breadcrumb a:hover, .ant-breadcrumb-link a:hover { color: var(--ctp-mauve) !important; }
+  .ant-breadcrumb-separator { color: var(--ctp-overlay1) !important; }
+
+  .antd-pro-components-calendar-index-calendarHeader,
+  .antd-pro-components-calendar-index-headerUnit,
+  .antd-pro-components-calendar-index-headerUnitView,
+  .antd-pro-components-calendar-index-headerUnitView > div,
+  .antd-pro-components-calendar-index-headerItem,
+  .antd-pro-components-calendar-index-headerItemText {
+    color: var(--ctp-subtext1) !important;
+  }
+  .antd-pro-components-calendar-index-activeHeaderItemText {
+    color: var(--ctp-mauve) !important;
+  }
+  .antd-pro-components-calendar-index-bodyUnitText { color: var(--ctp-overlay1) !important; }
+  .antd-pro-components-calendar-index-bodyLine { border-color: var(--ctp-surface1) !important; }
+
+  /* schedule / timetable inline colored cells & tags */
+  [style*="background: rgb(229, 238, 255)"], [style*="background-color: rgb(229, 238, 255)"] {
+    background-color: rgba(138,173,244,.15) !important;
+    color: var(--ctp-blue) !important;
+  }
+  [style*="background: rgb(220, 208, 255)"], [style*="background-color: rgb(220, 208, 255)"] {
+    background-color: rgba(198,160,246,.15) !important;
+    color: var(--ctp-mauve) !important;
+  }
+  [style*="color: purple"], [style*="color: Purple"], [style*="color:Purple"], [style*="color:purple"] {
+    color: var(--ctp-mauve) !important;
+  }
+  [style*="color: rgb(19, 194, 194)"] { color: var(--ctp-teal) !important; }
+  [style*="color: rgb(0, 179, 119)"] { color: var(--ctp-green) !important; }
+  [style*="color: rgb(232, 55, 67)"] { color: var(--ctp-red) !important; }
+  [style*="color: rgb(250, 173, 20)"] { color: var(--ctp-yellow) !important; }
+  [style*="color: rgb(250, 84, 28)"] { color: var(--ctp-peach) !important; }
+  [style*="color: rgb(50, 111, 255)"] { color: var(--ctp-blue) !important; }
+
+  /* inline dark text colors missed earlier */
+  [style*="color: rgb(92, 92, 92)"], [style*="color: rgb(34, 34, 34)"] { color: var(--ctp-subtext1) !important; }
+
+/* ===== v10 fixes: global select safety, time-table search row, timeline point ===== */
+
+  .ant-select .ant-select-selection,
+  .ant-select-enabled .ant-select-selection,
+  .ant-select-selection:hover,
+  .ant-select-selection:focus {
+    background-color: var(--ctp-mantle) !important;
+    border-color: var(--ctp-surface2) !important;
+    color: var(--ctp-text) !important;
+  }
+  .antd-pro-pages-teacher-manage-teacher-time-table-index-container .ant-select-selection {
+    background-color: var(--ctp-mantle) !important;
+    border-color: var(--ctp-surface2) !important;
+    color: var(--ctp-text) !important;
+  }
+  .antd-pro-pages-teacher-manage-teacher-time-table-index-container .ant-select-selection__placeholder,
+  .antd-pro-pages-teacher-manage-teacher-time-table-index-container .ant-select-arrow {
+    color: var(--ctp-overlay1) !important;
+  }
+  .antd-pro-pages-teacher-manage-teacher-time-table-index-searchView,
+  .antd-pro-pages-teacher-manage-teacher-time-table-index-searchView > div {
+    color: var(--ctp-text) !important;
+  }
+  [class*="css-greenPoint"] { background-color: var(--ctp-green) !important; }
+
+/* ===== v11 fixes: time picker selected option ===== */
+
+  .ant-time-picker-panel-select-option-selected,
+  .ant-time-picker-panel-select-option-selected:hover {
+    background-color: var(--ctp-surface1) !important;
+    color: var(--ctp-mauve) !important;
+    font-weight: 500 !important;
+  }
+  .ant-time-picker-panel-select-option:hover { background-color: var(--ctp-surface0) !important; }
+  .ant-time-picker-panel-select-option { color: var(--ctp-text) !important; }
+
+
+/* ===== v12 fixes: timetable modal popover text ===== */
+
+  .antd-pro-pages-teacher-manage-teacher-time-table-compontents-index-cellPopover,
+  .antd-pro-pages-teacher-manage-teacher-time-table-compontents-index-popoverItem { color: var(--ctp-text) !important; }
+  .antd-pro-pages-teacher-manage-teacher-time-table-compontents-index-popoverItemKey { color: var(--ctp-subtext0) !important; }
+  .antd-pro-pages-teacher-manage-teacher-time-table-compontents-index-popoverItemValue,
+  .antd-pro-pages-teacher-manage-teacher-time-table-compontents-index-popoverItemValue a { color: var(--ctp-text) !important; }
+  .antd-pro-pages-teacher-manage-teacher-schedule-compontents-manage-schedule-index-row .antd-pro-pages-teacher-manage-teacher-schedule-compontents-manage-schedule-index-desc { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-schedule-compontents-manage-schedule-index-row .antd-pro-pages-teacher-manage-teacher-schedule-compontents-manage-schedule-index-value { color: var(--ctp-subtext1) !important; }
+  .antd-pro-pages-teacher-manage-teacher-time-table-compontents-course-result-title { color: var(--ctp-subtext1) !important; }
+
+
+/* ===== v13 fixes: timezone management white card ===== */
+
+  .antd-pro-pages-tool-manage-timezone-manage-style-timezoneManage,
+  [class*="timezone-manage-style-timezoneManage"],
+  [class*="tool-manage-timezone"] {
+    background: var(--ctp-base) !important;
+    color: var(--ctp-text) !important;
+  }
+  [class*="timezone-manage-style"] .ant-radio-wrapper,
+  [class*="timezone-manage-style"] .ant-radio-wrapper > span:not(.ant-radio) {
+    color: var(--ctp-text) !important;
+  }
